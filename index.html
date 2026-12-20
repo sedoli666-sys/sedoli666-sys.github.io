@@ -35,7 +35,7 @@ svg{width:22px;height:22px;flex:none}
 <body>
 <main>
   <img class="foto" src="kartvizit.jpg" alt="Serdar Ozan Karabiber kartvizit tasarımı" width="1080" height="1080">
-  <a class="btn" href="serdar-ozan-karabiber.vcf" type="text/vcard">
+  <a class="btn" id="kaydet" href="serdar-ozan-karabiber.vcf" type="text/vcard">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M19 8v6M16 11h6"/></svg>
     Rehbere Kaydet
   </a>
@@ -43,7 +43,27 @@ svg{width:22px;height:22px;flex:none}
     <a class="btn" href="tel:+905384043226">Ara</a>
     <a class="btn" href="https://wa.me/905384043226">WhatsApp</a>
   </div>
+  <p class="tel" id="resimli" hidden><a href="serdar-ozan-karabiber.vcf">Fotoğrafıyla kaydet (dosya olarak)</a></p>
   <p class="tel">Telefon: <a href="tel:+905384043226">0538 404 32 26</a></p>
 </main>
+<script>
+{
+  // Android: rehberin "Yeni kişi" ekranını dolu açar (indirme sormaz).
+  if (/Android/i.test(navigator.userAgent)) {
+    const e = encodeURIComponent;
+    const vcf = location.origin + location.pathname.replace(/[^/]*$/, '') + 'serdar-ozan-karabiber.vcf';
+    const notlar = 'Satış Pazarlama Uzmanı\nPsikolojik Satış Pazarlama Uzmanı\nYapay Zeka ve Blockchain Araştırmacısı\nBeste ve Söz Yazarı';
+    document.getElementById('kaydet').href =
+      'intent:#Intent;action=android.intent.action.INSERT;type=vnd.android.cursor.dir/raw_contact' +
+      ';S.name=' + e('Serdar Ozan Karabiber') +
+      ';S.phone=' + e('+905384043226') + ';i.phone_type=2' +
+      ';S.job_title=' + e('Satış Pazarlama Uzmanı') +
+      ';S.notes=' + e(notlar) +
+      ';S.browser_fallback_url=' + e(vcf) + ';end';
+    document.getElementById('kaydet').removeAttribute('type');
+    document.getElementById('resimli').hidden = false;
+  }
+}
+</script>
 </body>
 </html>
