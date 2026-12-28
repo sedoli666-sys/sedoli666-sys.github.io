@@ -1,0 +1,12 @@
+# Serdar Ozan Karabiber
+
+> Satış Pazarlama Uzmanı, Psikolojik Satış Pazarlama Uzmanı, Yapay Zeka ve Blockchain Araştırmacısı, Beste ve Söz Yazarı. Bu site kişisel dijital kartvizittir.
+
+## Sayfalar
+
+- [Dijital Kartvizit](https://sedoli666-sys.github.io/): Rehbere kaydetme, arama ve WhatsApp düğmeleri
+- [Kişi kartı (vCard)](https://sedoli666-sys.github.io/serdar-ozan-karabiber.vcf): Rehbere eklenebilen iletişim dosyası
+
+## Diğer
+
+- [GitHub profili](https://github.com/sedoli666-sys): Çalışma konuları ve projeler
